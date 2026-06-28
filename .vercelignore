@@ -1,0 +1,4 @@
+*.traineddata
+node_modules
+server/data/*.json
+.env

@@ -1,0 +1,15 @@
+{
+  "profile": {
+    "fontSize": 16,
+    "theme": "dark",
+    "lang": "fr"
+  },
+  "visual": {
+    "colorFilter": "none",
+    "darkMode": false
+  },
+  "keyboard": {
+    "keySize": 60,
+    "keyColor": "#00D9A5"
+  }
+}
